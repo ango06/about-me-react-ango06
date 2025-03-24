@@ -1,29 +1,34 @@
 import React from 'react'
-import Favorites from './components/Favorites.jsx';
+import Images from './components/Images.jsx';
 import Life from './components/Life.jsx';
+import Facts from './components/Facts.jsx';
 import Socials from './components/Socials.jsx';
 
 function App() {
 
+  // INFORMATION
   const favorites = [
     {
       media: "https://musicart.xboxlive.com/7/9a555100-0000-0000-0000-000000000002/504/image.jpg",
-      title: "The Polar Express"
+      title: "The Polar Express",
+      attr: "m-5 h-75 shadow-[5px_5px_5px_black]"
     },
     {
       media: "https://m.media-amazon.com/images/M/MV5BZjkxZWJiNTUtYjQwYS00MTBlLTgwODQtM2FkNWMyMjMwOGZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-      title: "Money Heist"
+      title: "Money Heist",
+      attr: "m-5 h-75 shadow-[5px_5px_5px_black]"
     },
     {
       media: "https://resizing.flixster.com/83UQXPP7xfgkSiO0pxP15TX0tYE=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjFiZDAyNGYtYzQ5MS00ODg2LWFiYTctMzNmNmFiYjAwNjMwLmpwZw==",
-      title: "The Marvelous Mrs. Maisel"
+      title: "The Marvelous Mrs. Maisel",
+      attr: "m-5 h-75 shadow-[5px_5px_5px_black]"
     },
     {
       media: "https://m.media-amazon.com/images/M/MV5BMTk1MzY1MzU1MF5BMl5BanBnXkFtZTcwOTQ2NjM3MQ@@._V1_.jpg",
-      title: "Journey to the Center of the Earth"
+      title: "Journey to the Center of the Earth",
+      attr: "m-5 h-75 shadow-[5px_5px_5px_black]"
     }
   ];
-
   const life = [
     {
       picture: "soccer.png",
@@ -50,7 +55,43 @@ function App() {
       description: "IM women's flag football champs but I shrunk the shirt"
     },
   ]
-
+  const facts = [
+    {
+      set: [
+        "Vietnamese",
+        "Fall/winter person turned summer lover",
+        "Always carrying chapstick",
+        "Better late than never",
+        "Actually life is beautiful and I have the time"
+      ]
+    },
+    {
+      set: [
+        "Favorite color: green",
+        "Favorite food: any noodle variation",
+        "Superpower choice: telekenesis",
+        "Best holiday: Christmas",
+        "Best fruits: mango & watermelon"
+      ]
+    }
+  ];
+  const factsImgs = [
+    {
+      media: "https://amandasushma.com/wp-content/uploads/2021/12/personality-type.jpg?w=1200",
+      title: "Personality type",
+      attr: "w-1/3"
+    },
+    {
+      media: "https://www.buildingbeautifulsouls.com/wp-content/uploads/2015/12/Aquarius-Zodiac-Star-Sign-Traits-Personality-Characteristics-1280x960.jpg",
+      title: "Aquarius zodiac sign",
+      attr: "w-1/3"
+    },
+    {
+      media: "https://www.morishnuts.com.au/cdn/shop/articles/MN-Blog_0000s_0003_Background.jpg?v=1700616337",
+      title: "Year of the dog",
+      attr: "w-1/3"
+    }
+  ];
   const socials = [
     {
       link: "https://www.instagram.com/angelango621",
@@ -85,107 +126,75 @@ function App() {
   ];
 
   // TAILWIND
-  const flexbox = "flex flex-row justify-around p-2.5";
+  const flexbox = "flex flex-row justify-around";
+  // LINKS
+  const spotifyEmbed = "https://open.spotify.com/embed/playlist/37i9dQZF1EpjeBzB9UN9x7?utm_source=generator";
 
   return (
-    /*
-      As you may have noticed, all CSS is within the "className" attribute.
-      This is how you incorporate Tailwind in any element!
-    */
-
-    // Render body of html below
-    // add marquee animation first thing
-
-    /*
-
-
-
-
-
-
-      <section id="facts" className="text-section">
-        <h3>Rapid fire facts</h3>
-        <div class="flex-box">
-          <div>
-            <ul>
-              <li>Vietnamese</li>
-              <li>Fall/winter person turned summer lover</li>
-              <li>Always carrying chapstick</li>
-              <li>"Now or never"</li>
-              <li>"Actually life is beautiful and I have time"</li>
-            </ul>
-          </div>
-          <div>
-            <ul>
-              <li>Favorite color: green</li>
-              <li>Favorite food: any noodle variation</li>
-              <li>Superpower choice: telekenesis</li>
-              <li>Best holiday: Christmas</li>
-              <li>Best fruits: mango & watermelon</li>
-            </ul>
-          </div>
-        </div>
-        <div className="flex-box">
-          <img src="https://amandasushma.com/wp-content/uploads/2021/12/personality-type.jpg?w=1200" width="33%" />
-          <img src="https://www.buildingbeautifulsouls.com/wp-content/uploads/2015/12/Aquarius-Zodiac-Star-Sign-Traits-Personality-Characteristics-1280x960.jpg" width="33%" />
-          <img src="https://www.morishnuts.com.au/cdn/shop/articles/MN-Blog_0000s_0003_Background.jpg?v=1700616337" width="33%" />
-        </div>
-      </section>
-
-    */
-   
     <>
-      <section id="about">
-        <div className={flexbox}>
+      <section id="about" className="p-[50px] text-center">
+        <div className={`${flexbox} items-center`}>
           <div>
-            <h1 id="name">Angela Ngo</h1>
-            <h2>About Me!</h2>
-            <div className="">
-              <p>Hii! I’m a freshman majoring in Computer Science from Frederick, MD. I love going out to eat 
-              different cuisines at new places, working out, watching movies with my friends, traveling, learning the guitar, 
-              being outside, listening to music, and playing intramural sports at UMD! I’m super 
-              excited to be a part of this club and meet all of you! Learn more about me below ↓</p>
+            <h1 className="text-[100px] text-[#d9d0c3] m-[20px] font-bold [text-shadow:5px_5px_6px_#2d0640] [-webkit-text-stroke-width:5px] 
+              [-webkit-text-stroke-color:#2d0640]">Angela Ngo</h1>
+            <h2 className="text-[50px] text-[#2d0640] font-bold">About Me!</h2>
+            <div className="m-[60px] p-[20px] bg-[#d9d0c3] rounded-3xl text-[#2d0640]">
+              <p>Hii! I’m a freshman majoring in Computer Science from Frederick, MD. I love going out to eat different cuisines at new places, 
+                working out, watching movies with my friends, traveling, learning the guitar, being outside, listening to music, and playing 
+                intramural sports at UMD! I’m super excited to be a part of this club and meet all of you! Learn more about me below ↓</p>
             </div>
           </div>
           <div>
-            <img src="testudo.PNG" alt="Me and Testudo" className="h-25" />
+            <img src="testudo.PNG" alt="Me and Testudo" className="justify-self-center w-2/3 rounded-xl border-14 border-[#d9d0c3]" />
           </div>
         </div>
       </section>
 
-      <section id="music-embed" className={flexbox}>
-        <div className="item-center flex">
-          <img src="fish.PNG" className="h-75" alt="Me and a fish" />
-        </div>
-        <div id="embed">
-          <h3>Check out what I'm playing on repeat!</h3>
-          <iframe className="rounded-2xl h-112 width-<4/5>" src="https://open.spotify.com/embed/playlist/37i9dQZF1EpjeBzB9UN9x7?utm_source=generator" frameBorder="1" 
-            allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-		  </section>
-
-      <section id="favorites">
-        <h3 className="text-center p-2.5 text-white bg-[#2d0640]">Some of My Favorite Shows and Movies</h3>
+      <section id="music-embed" className="mb-[40px] p-[40px_40px_100px_40px] bg-[#d9d0c3]">
         <div className={flexbox}>
-          {favorites.map(favorite => <Favorites favorite={favorite} />)}
+          <div className="m-[0_20px] mt-16 flex items-center">
+            <img src="fish.PNG" className="h-[400px] shadow-[5px_5px_5px_black]" alt="Me and a fish" />
+          </div>
+          <div className="ml-[20px] text-center items-center grow">
+            <h3 className="mb-[30px] text-[30px] text-[#7a1747] underline font-bold">Check out what I'm playing on repeat!</h3>
+            <iframe className="justify-self-center rounded-2xl h-[450px] w-7/8 shadow-[5px_5px_5px_black]" src={spotifyEmbed} allow="autoplay; 
+              clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" ></iframe>
+          </div>
         </div>
 		  </section>
 
-      <section id="life" className="mb-12 p-5 text-center bg-[#dbcad1]">
-        <h2 className="text-center mb-2.5 text-5xl text-[#2d0640]">My Life Recently</h2>
+      <section id="favorites" className="m-[80px_0]">
+        <h4 className="text-center text-[20px] p-[15px] text-white bg-[#2d0640] font-bold">Some of My Favorite Shows and Movies</h4>
+        <div className={flexbox}>
+          {favorites.map(favorite => <Images image={favorite} />)}
+        </div>
+		  </section>
+
+      <section id="life" className="mb-[50px] p-[20px_20px_80px_20px] bg-[#dbcad1]">
+        <h2 className="text-center m-[40px] text-5xl text-[#2d0640] font-bold [text-shadow:2px_2px_4px_white]">My Life Recently</h2>
         <div className={flexbox}>
           {life.map(event => <Life life={event} />)}
         </div>
       </section>
 
-      <section id="socials">
-        <h2 className="text-center mb-2.5 text-5xl text-[#2d0640] underline">Connect with me</h2>
+      <section id="facts" className="m-10 p-10 bg-[#d9d0c3] rounded-3xl">
+        <h3 className="text-center mb-5 text-[20px] text-[#7a1747] font-bold">Rapid fire facts</h3>
+        <div className={flexbox}>
+          {facts.map(factSet => <Facts set={factSet} />)}
+        </div>
+        <div className={`${flexbox} mt-10`}>
+          {factsImgs.map(image => <Images image={image} />)}
+        </div>
+      </section>
+
+      <section id="socials" className="mt-15 mb-30 text-center">
+        <h2 className="m-10 text-5xl text-[#2d0640] underline font-bold">Connect with me</h2>
         <div className={flexbox}>
           {socials.map(social => <Socials social={social} />)}
         </div>
       </section>
 
-      <footer>
+      <footer className="m-5">
         <p>Contact: ango6@terpmail.umd.edu</p>
         <p>© 2025 Angela Ngo.</p>
       </footer>

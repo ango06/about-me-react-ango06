@@ -2,11 +2,11 @@ const Socials = (props) => {
     const social = props.social;
 
     return (
-        <div className="items-center text-center m-2 p-5 w-50 bg-[#dbcad1] rounded-2xl hover:bg-[#7a1747]">
+        <div className="items-center text-center m-2 p-[30px] w-[250px] bg-[#dbcad1] rounded-2xl hover:bg-[#7a1747] shadow-[0_4px_8px_0_rgba(0,0,0,0.2)]">
             <a href={social.link} target="_blank">
-            <img src={social.icon} alt={social.description} />
+                <img src={social.icon} alt={social.description} className="justify-self-center h-25" />
             </a>
-            <p>{social.handle}</p>
+            <p className="mt-8 bg-white border border-black">{social.handle}</p>
         </div>
     )
 }
