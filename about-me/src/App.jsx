@@ -176,7 +176,7 @@ function App() {
       <section id="about" className="p-[50px] text-center">
         <div className={`${flexbox} items-center`}>
           <div>
-            <h1 className="text-[100px] text-[#d9d0c3] m-[20px] font-bold [text-shadow:5px_5px_6px_#2d0640] [-webkit-text-stroke-width:5px] 
+            <h1 className="text-[6vw] text-[#d9d0c3] m-[20px] font-bold [text-shadow:5px_5px_6px_#2d0640] [-webkit-text-stroke-width:5px] 
               [-webkit-text-stroke-color:#2d0640]">Angela Ngo</h1>
             <h2 className="text-[50px] text-[#2d0640] font-bold">About Me!</h2>
             <div className="m-[60px] p-[20px] bg-[#d9d0c3] rounded-3xl text-[#2d0640]">

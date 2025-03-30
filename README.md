@@ -56,5 +56,6 @@ Tailwind CSS is a special tool that makes styling your website easier and faster
 - custom pulse animation to header [social media section]
 - spin animation to vinyl image [music section]
 - tried to make a transform tranistion on the stars instead of using marquee [in the header]
-- - I couldn't figure out how to do it exactly like Gavin's example so it'd kind of bad right now
-- bounce animation when u click and hold the images [rapid facts section]
+- - I couldn't figure out how to do it exactly like Gavin's example so it'd kind of bad right now but I'll try to work on it in the future
+- - unrelated but I will also try to change using pixels to viewport width at some point as well
+- bounce animation when you click and hold the images [rapid facts section]
