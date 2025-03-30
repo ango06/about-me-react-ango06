@@ -50,4 +50,11 @@ Tailwind CSS is a special tool that makes styling your website easier and faster
 <br>
 
 ## ✏️ Changes
-- [write here in bullet points]
+- bounce animation to the arrow [about section]
+- translation transition that increases the size of the pictures when hovering [recent life section]
+- also applied the scale transition as well as changing color upon hovering [social media boxes]
+- custom pulse animation to header [social media section]
+- spin animation to vinyl image [music section]
+- tried to make a transform tranistion on the stars instead of using marquee [in the header]
+- - I couldn't figure out how to do it exactly like Gavin's example so it'd kind of bad right now
+- bounce animation when u click and hold the images [rapid facts section]

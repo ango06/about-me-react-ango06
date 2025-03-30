@@ -79,17 +79,17 @@ function App() {
     {
       media: "https://amandasushma.com/wp-content/uploads/2021/12/personality-type.jpg?w=1200",
       title: "Personality type",
-      attr: "w-1/3"
+      attr: "w-1/3 active:animate-bounce"
     },
     {
       media: "https://www.buildingbeautifulsouls.com/wp-content/uploads/2015/12/Aquarius-Zodiac-Star-Sign-Traits-Personality-Characteristics-1280x960.jpg",
       title: "Aquarius zodiac sign",
-      attr: "w-1/3"
+      attr: "w-1/3 active:animate-bounce"
     },
     {
       media: "https://www.morishnuts.com.au/cdn/shop/articles/MN-Blog_0000s_0003_Background.jpg?v=1700616337",
       title: "Year of the dog",
-      attr: "w-1/3"
+      attr: "w-1/3 active:animate-bounce"
     }
   ];
   const socials = [
@@ -129,9 +129,50 @@ function App() {
   const flexbox = "flex flex-row justify-around";
   // LINKS
   const spotifyEmbed = "https://open.spotify.com/embed/playlist/37i9dQZF1EpjeBzB9UN9x7?utm_source=generator";
+  const vinylIMG = "https://gallery.yopriceville.com/downloadfullsize/send/14219";
 
   return (
     <>
+      <style>
+        {`
+          @keyframes pulseColor {
+            0%, 100% { color: #2d0640; }
+            50% { color: white; }
+          }
+          .animate-pulse-color {
+            animation: pulseColor 2s ease-in-out infinite;
+          }
+
+          @keyframes marquee {
+            to { transform: translateX(50%); }
+          }
+          .marquee {
+            display: flex;
+            animation: marquee var(--speed, 20s) linear infinite var(--direction, forwards);
+            width: max-content;
+          }
+        `}
+      </style>
+
+    	<header>
+        <div className="overflow-clip">
+          <div className="marquee whitespace-nowrap">
+            <span>☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★</span>
+            <span>☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★</span>
+            <span>☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★</span>
+          </div>
+        </div>
+        {/*
+        <div className="overflow-clip">
+          <div className="marquee [--direction:reverse] whitespace-nowrap">
+            <span>☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★</span>
+            <span>☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★</span>
+            <span>☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★ ☆★</span>
+          </div>
+        </div>
+        */}
+      </header>
+
       <section id="about" className="p-[50px] text-center">
         <div className={`${flexbox} items-center`}>
           <div>
@@ -141,7 +182,8 @@ function App() {
             <div className="m-[60px] p-[20px] bg-[#d9d0c3] rounded-3xl text-[#2d0640]">
               <p>Hii! I’m a freshman majoring in Computer Science from Frederick, MD. I love going out to eat different cuisines at new places, 
                 working out, watching movies with my friends, traveling, learning the guitar, being outside, listening to music, and playing 
-                intramural sports at UMD! I’m super excited to be a part of this club and meet all of you! Learn more about me below ↓</p>
+                intramural sports at UMD! I’m super excited to be a part of this club and meet all of you! Learn more about me below</p>
+              <p className="text-[50px] animate-bounce">↓</p>
             </div>
           </div>
           <div>
@@ -150,14 +192,15 @@ function App() {
         </div>
       </section>
 
-      <section id="music-embed" className="mb-[40px] p-[40px_40px_100px_40px] bg-[#d9d0c3]">
+      <section id="music-embed" className="mb-[40px] p-[40px] bg-[#d9d0c3]">
         <div className={flexbox}>
-          <div className="m-[0_20px] mt-16 flex items-center">
-            <img src="fish.PNG" className="h-[400px] shadow-[5px_5px_5px_black]" alt="Me and a fish" />
+          <div className="m-[0_20px] flex flex-col items-center">
+            <img src="fish.PNG" className="h-[400px] m-5 shadow-[5px_5px_5px_black]" alt="Me and a fish" />
+            <img src={vinylIMG} className="h-[200px] m-5 animate-spin [animation-duration:3000ms]" alt="Vinyl record" />
           </div>
           <div className="ml-[20px] text-center items-center grow">
             <h3 className="mb-[30px] text-[30px] text-[#7a1747] underline font-bold">Check out what I'm playing on repeat!</h3>
-            <iframe className="justify-self-center rounded-2xl h-[450px] w-7/8 shadow-[5px_5px_5px_black]" src={spotifyEmbed} allow="autoplay; 
+            <iframe className="justify-self-center rounded-2xl h-[520px] w-7/8 shadow-[5px_5px_5px_black]" src={spotifyEmbed} allow="autoplay; 
               clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" ></iframe>
           </div>
         </div>
@@ -188,7 +231,7 @@ function App() {
       </section>
 
       <section id="socials" className="mt-15 mb-30 text-center">
-        <h2 className="m-10 text-5xl text-[#2d0640] underline font-bold">Connect with me</h2>
+        <h2 className="m-10 text-5xl text-[#2d0640] underline font-bold animate-pulse-color">Connect with me</h2>
         <div className={flexbox}>
           {socials.map(social => <Socials social={social} />)}
         </div>
