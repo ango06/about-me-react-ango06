@@ -79,17 +79,17 @@ function App() {
     {
       media: "https://amandasushma.com/wp-content/uploads/2021/12/personality-type.jpg?w=1200",
       title: "Personality type",
-      attr: "w-1/3 active:animate-bounce"
+      attr: "w-1/3"
     },
     {
       media: "https://www.buildingbeautifulsouls.com/wp-content/uploads/2015/12/Aquarius-Zodiac-Star-Sign-Traits-Personality-Characteristics-1280x960.jpg",
       title: "Aquarius zodiac sign",
-      attr: "w-1/3 active:animate-bounce"
+      attr: "w-1/3"
     },
     {
       media: "https://www.morishnuts.com.au/cdn/shop/articles/MN-Blog_0000s_0003_Background.jpg?v=1700616337",
       title: "Year of the dog",
-      attr: "w-1/3 active:animate-bounce"
+      attr: "w-1/3"
     }
   ];
   const socials = [
@@ -219,7 +219,7 @@ function App() {
       </section>
 
       <section id="facts" className="m-10 p-10 bg-[#d9d0c3] rounded-3xl">
-        <h3 className="text-center mb-5 text-[20px] text-[#7a1747] font-bold">Rapid fire facts</h3>
+        <h3 className="text-center mb-5 text-[20px] text-[#7a1747] font-bold active:animate-bounce">Rapid fire facts</h3>
         <div className={flexbox}>
           {facts.map(factSet => <Facts set={factSet} />)}
         </div>
